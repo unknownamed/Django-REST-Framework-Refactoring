@@ -1,8 +1,6 @@
 <a id="project-overview-added"></a>
 
-[프로젝트 안내](#project-overview-added) · [기존 README 전체 내용](#original-readme-preserved)
-
-# Django Blog REST API · ViewSet & Router
+# Django REST API 리팩터링
 
 **APIView로 만든 블로그 API를 ModelViewSet과 Router로 리팩터링한 프로젝트입니다.**
 
