@@ -10,9 +10,9 @@
 
 ## API 시연
 
-<a href="docs/images/drf-viewset-api-demo.gif"><img src="docs/images/drf-viewset-api-demo.gif" width="720" alt="Django ViewSet 게시글 생성, 조회, 수정, 제목 변경 액션과 삭제"></a>
+<a href="https://cdn.jsdelivr.net/gh/unknownamed/Django-REST-Framework-Refactoring@3e98112c278166926b936d496c8d785cb09b3f02/docs/demo/playback.mp4"><img src="docs/images/drf-viewset-api-demo.gif" width="720" alt="Django ViewSet 게시글 생성, 조회, 수정, 제목 변경 액션과 삭제"></a>
 
-[시연 영상 재생](docs/demo/playback.mp4)
+[시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Django-REST-Framework-Refactoring@3e98112c278166926b936d496c8d785cb09b3f02/docs/demo/playback.mp4)
 
 빈 목록 조회 → 글 생성(201) → 상세 조회 → 제목 수정 → 커스텀 액션으로 제목을 `A`로 변경 → 삭제(204) → 빈 목록 확인 흐름입니다. 별도 로컬 SQLite DB에서 받은 실제 HTTP 요청·응답을 16:9 GIF로 정리했습니다.
 
