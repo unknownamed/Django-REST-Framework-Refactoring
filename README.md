@@ -10,7 +10,7 @@
 
 ## API 시연
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/Django-REST-Framework-Refactoring@3e98112c278166926b936d496c8d785cb09b3f02/docs/demo/playback.mp4"><img src="docs/images/drf-viewset-api-demo.gif" width="720" alt="Django ViewSet 게시글 생성, 조회, 수정, 제목 변경 액션과 삭제"></a>
+<img src="docs/images/drf-viewset-api-demo.gif" width="720" alt="Django ViewSet 게시글 생성, 조회, 수정, 제목 변경 액션과 삭제">
 
 [시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Django-REST-Framework-Refactoring@3e98112c278166926b936d496c8d785cb09b3f02/docs/demo/playback.mp4)
 
