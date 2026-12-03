@@ -2,12 +2,6 @@
 
 **APIView로 만든 블로그 API를 ModelViewSet과 Router로 리팩터링한 프로젝트입니다.**
 
-`GenericAPIView + Mixins`를 거쳐 공통 CRUD 코드를 줄이고, `@action`으로 제목 변경 기능을 추가했습니다.
-
-`Python` · `Django 6.0.4` · `Django REST Framework` · `SQLite` · `Insomnia`
-
-[리팩터링 과정 전체](LEARNING-NOTES.md) · [이전 APIView 구현](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework)
-
 ## API 시연
 
 <img src="docs/images/drf-viewset-api-demo.gif" width="720" alt="Django ViewSet 게시글 생성, 조회, 수정, 제목 변경 액션과 삭제">
@@ -17,6 +11,12 @@
 빈 목록 조회 → 글 생성(201) → 상세 조회 → 제목 수정 → 커스텀 액션으로 제목을 `A`로 변경 → 삭제(204) → 빈 목록 확인 흐름입니다. 별도 로컬 SQLite DB에서 받은 실제 HTTP 요청·응답을 16:9 GIF로 정리했습니다.
 
 [실행 환경과 캡처 과정](docs/demo-capture.md)
+
+`GenericAPIView + Mixins`를 거쳐 공통 CRUD 코드를 줄이고, `@action`으로 제목 변경 기능을 추가했습니다.
+
+`Python` · `Django 6.0.4` · `Django REST Framework` · `SQLite` · `Insomnia`
+
+[리팩터링 과정 전체](LEARNING-NOTES.md) · [이전 APIView 구현](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework)
 
 ## 커스텀 기능 미리보기
 
