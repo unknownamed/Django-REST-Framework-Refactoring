@@ -24,6 +24,12 @@
 
 > `/posts/1/title_change_A/` 요청 후 제목이 `A`로 바뀐 기존 실행 화면입니다.
 
+## 공통 CRUD와 ‘제목만 A로 변경’의 경계
+
+이전 실습에서는 목록과 상세 뷰마다 조회·생성·수정·삭제 메서드를 직접 작성했습니다. 여기서는 `PostViewSet`에 QuerySet과 Serializer를 지정하고 `SimpleRouter`에 `posts`를 등록해 공통 URL을 만듭니다. 생성 시에는 `perform_create`에서 현재 인증된 이용자를 작성자로 연결합니다.
+
+가령 본문이 있는 글 한 건에 `title_change_A` 요청을 보내면 해당 기본 키의 객체를 찾아 제목을 정확히 `A`로 바꾸고 저장합니다. 응답에는 바뀐 제목과 기존 본문이 함께 들어 있습니다. 목록 전체가 아닌 글 하나에 적용하는 동작이므로 `@action(detail=True, methods=["PATCH"])`로 선언했습니다. 이 사례를 따라가면 기본 CRUD를 프레임워크에 맡긴 뒤에도 도메인별 동작을 어디에 추가하는지 볼 수 있습니다. [ViewSet과 커스텀 동작](blog/views.py) · [Router 등록](blog/urls.py)
+
 ## 무엇을 바꿨나요?
 
 | 단계 | 처리 방식 | 학습 내용 |
