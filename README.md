@@ -4,7 +4,7 @@ APIView로 직접 작성했던 블로그 API를 `ModelViewSet`과 `SimpleRouter`
 
 <img src="docs/images/drf-viewset-api-demo.gif" width="720" alt="인증 확인, 게시글 생성, 전체 수정, 제목 변경 액션과 삭제 요청 시연">
 
-[시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Django-REST-Framework-Refactoring@3e98112c278166926b936d496c8d785cb09b3f02/docs/demo/playback.mp4) · [GIF 캡처 환경](docs/demo-capture.md)
+[시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Django-REST-Framework-Refactoring@7194d1cf341703d1be3a45a150cbdc223226145a/docs/demo/playback.mp4) · [GIF 캡처 환경](docs/demo-capture.md)
 
 `Python` · `Django 6.0.4` · `Django REST Framework` · `SQLite` · `Insomnia`
 
