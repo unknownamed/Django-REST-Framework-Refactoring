@@ -2,7 +2,7 @@
 
 APIView로 직접 작성했던 블로그 API를 `ModelViewSet`과 `SimpleRouter`로 다시 만든 프로젝트입니다. 메서드마다 반복하던 조회·생성·수정·삭제 코드를 줄이고, `@action`으로 글 하나에 적용하는 제목 변경 기능을 추가했습니다.
 
-<img src="docs/images/drf-viewset-api-demo.gif" width="720" alt="게시글 생성, 조회, 수정, 제목 변경 액션과 삭제 요청 시연">
+<img src="docs/images/drf-viewset-api-demo.gif" width="720" alt="인증 확인, 게시글 생성, 전체 수정, 제목 변경 액션과 삭제 요청 시연">
 
 [시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Django-REST-Framework-Refactoring@3e98112c278166926b936d496c8d785cb09b3f02/docs/demo/playback.mp4) · [GIF 캡처 환경](docs/demo-capture.md)
 

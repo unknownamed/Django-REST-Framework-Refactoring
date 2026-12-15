@@ -1,28 +1,16 @@
-# ViewSet 실행 GIF
+# 시연 녹화 환경
 
-Python 3.12, Django 6.0.4, Django REST Framework 3.18.1로 저장소의 Django 코드를 실행했습니다. GIF는 실제 HTTP 요청·응답·상태 코드를 1280×720 프레임에 배치한 기록입니다.
+README의 GIF와 영상은 이 저장소의 서버를 로컬에서 실행하고, 실제로 보낸 요청과 응답을 녹화한 것입니다.
 
-## 실행 환경
+- 서버: `python manage.py runserver`로 실행했습니다. 새 SQLite DB를 만들고 예시 글 3개와 테스트 계정을 넣었습니다.
+- 요청 화면: 요청과 응답을 한눈에 보이도록 녹화용 확인 화면을 따로 만들어 썼습니다. 이 화면은 저장소에 포함하지 않았습니다. 화면에 보이는 상태 코드와 응답 본문은 서버가 돌려준 값 그대로입니다.
+- 인증: '로그인 인증 포함'을 켜면 테스트 계정의 Basic 인증 헤더를 붙여 보냅니다.
 
-캡처에는 원본 코드의 별도 복사본과 새 SQLite DB를 사용했습니다. 원본 소스와 저장소의 기존 DB는 변경하지 않았습니다. 로컬 데모 사용자로 Basic 인증을 적용했으며 인증 정보는 GIF에 포함하지 않았습니다.
+## 녹화 순서
 
-```bash
-python -m pip install "Django==6.0.4" "djangorestframework==3.18.1"
-python manage.py migrate
-python manage.py createsuperuser
-python manage.py runserver 127.0.0.1:18082
-```
-
-## 확인한 요청
-
-| 순서 | 요청 | 실제 응답 |
-| --- | --- | --- |
-| 1 | GET `/api/blog/posts/` | 200, 빈 배열 |
-| 2 | POST `/api/blog/posts/` | 201, 새 글과 ID |
-| 3 | GET `/api/blog/posts/{id}/` | 200, 글 상세 |
-| 4 | PATCH `/api/blog/posts/{id}/` | 200, 제목 `Updated title` |
-| 5 | PATCH `/api/blog/posts/{id}/title_change_A/` | 200, 제목 `A` |
-| 6 | DELETE `/api/blog/posts/{id}/` | 204, 본문 없음 |
-| 7 | GET `/api/blog/posts/` | 200, 빈 배열 |
-
-생성에는 `{"title": "ViewSet Demo", "text": "Created through the API"}`, 수정에는 `{"title": "Updated title"}`을 전송했습니다. 커스텀 액션 요청에는 본문이 필요하지 않습니다.
+1. 글 목록 조회 → 200
+2. 로그인 없이 글 작성 → 403, 인증을 포함하면 → 201
+3. 같은 경로의 PUT으로 글 전체 수정 → 200
+4. `@action`으로 추가한 `title_change_A` 경로(PATCH)로 제목 변경 → 200
+5. 글 삭제 → 204
+6. 목록을 다시 조회해 기존 글 3개만 남은 것 확인 → 200
